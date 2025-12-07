@@ -6,8 +6,6 @@ import { fileComplaint, trackComplaint, loginUser, registerUser } from './api';
 import './App.css';
 Chart.register(...registerables);
 
-
-
 // --- MOCK DATA ---
 const mockWardData = { '10': { corporator: 'Smt. Anita Singh', mobile: '9876543210', recentWork: ['New streetlights installed on main road.', 'Repaired major water pipeline leakage.'] }, '22': { corporator: 'Shri. Ramesh Gupta', mobile: '9871234567', recentWork: ['Road resurfacing project completed.', 'Conducted sanitation drive.'] } };
 const mockFaqData = [ { q: 'How do I file a complaint?', a: 'You can file a complaint by filling out the form on our homepage. Please provide as much detail as possible, including the exact location and a photo if possible.' }, { q: 'How long does it take to resolve a complaint?', a: 'The resolution time varies depending on the complexity of the issue and the department involved. The average time is 5-7 working days. You will receive notifications on status changes.' }, { q: 'Can I track my complaint?', a: 'Yes, after submitting a complaint, you will receive a unique Tracking ID. You can use this ID in the "Track Your Complaint" section to see the latest updates and the complete history of actions taken.' }, { q: 'Is my personal information safe?', a: 'Absolutely. We adhere to strict data privacy policies. Your personal information is only used for communication regarding your complaint and is not shared with third parties.' } ];
